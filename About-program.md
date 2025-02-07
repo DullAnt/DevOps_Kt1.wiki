@@ -1,0 +1,1 @@
+[About program](https://github.com/DullAnt/DevOps_Kt1/blob/master/readme.md) 
